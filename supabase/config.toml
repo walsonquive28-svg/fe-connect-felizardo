@@ -1,0 +1,7 @@
+project_id = "fe-connect"
+
+[functions.mux-upload]
+verify_jwt = true
+
+[functions.mux-webhook]
+verify_jwt = false
